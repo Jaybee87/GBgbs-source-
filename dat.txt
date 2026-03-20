@@ -1,0 +1,2 @@
+※GBSDATフォルダはGBgbs.exe と同じ場所に置いてください。
+※GBSDATフォルダ内にGBgbs.datを入れてください。
